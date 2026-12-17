@@ -38,5 +38,7 @@ Categories in `recipes/index.md` use `###` headings (not `##`). `new.sh` appends
 
 * Ingredients are bolded inline within instructions (e.g., `**4 large eggs**`)
 * Measurements include both volume and weight where applicable (e.g., `1 cup (200g)`)
+  * Convert between volume and weight with `recipes/weights.md`. It uses this site's numbers for sugar (200g per cup) and flour (125g per cup), not King Arthur's
+* Ingredient names follow `recipes/consistency.md` (e.g., `kosher salt`, `neutral oil`)
 * Unicode fractions are used (⅛ ¼ ⅓ ½ ⅔ ¾), not decimal or spelled-out fractions
 * Template sections (Prepare/Cook or Bake/Post-cook or Post-bake) are kept or removed as appropriate for the recipe
