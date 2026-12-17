@@ -66,20 +66,19 @@ Commands:
   * `peanut-butter-miso-cookies` (an unfinished draft) wraps a different item of a scratch list in `<p>`.
   * `weights` lacks Rouge's `language-plaintext highlighter-rouge` class on inline code. No CSS uses it.
 * Compared `<title>` on every page: all match.
-* `make check`: every relative link and image resolves except one that is also broken on the live site (see Risks).
+* `make check`: every relative link and image resolves. It first caught the `hero.jpg` on the `peanut-butter-miso-cookies` draft, which does not exist and is broken on the live site too. That image block is now commented out, as in other recipes without a photo.
 * Requested pages, folder redirects, extensionless URLs, images, and CSS from `make preview` with curl, and added, edited, and removed a page to confirm rebuilds.
 * Took headless Chrome screenshots of `/drivetone/` (dark background, image grid) and `/recipes/carnitas/` (fonts, hero image).
 
 ## Migration steps
 
-1. Fix or remove the `hero.jpg` image line in `recipes/peanut-butter-miso-cookies/index.md`, so `make check` passes. The image does not exist, and the live page shows it broken.
-2. Merge this branch's `build.py`, `requirements.txt`, `makefile`, Markdown fixes, and `.github/workflows/pages.yml` into `main`, but do not push yet.
-3. In GitHub, open the repository's **Settings > Pages**. Under **Build and deployment > Source**, change **Deploy from a branch** to **GitHub Actions**.
-4. On the same page, confirm that **Custom domain** still shows `pages.bradleyoesch.com` and **Enforce HTTPS** is still on. With an Actions deploy, GitHub uses this setting, not the `CNAME` file. DNS does not change.
-5. Push `main`. The **Deploy site** workflow builds, checks, and deploys. You can also start it from the **Actions** tab with **Run workflow**.
-6. Check the live site, then delete the Jekyll files listed below.
+1. Merge this branch's `build.py`, `requirements.txt`, `makefile`, Markdown fixes, and `.github/workflows/pages.yml` into `main`, but do not push yet.
+2. In GitHub, open the repository's **Settings > Pages**. Under **Build and deployment > Source**, change **Deploy from a branch** to **GitHub Actions**.
+3. On the same page, confirm that **Custom domain** still shows `pages.bradleyoesch.com` and **Enforce HTTPS** is still on. With an Actions deploy, GitHub uses this setting, not the `CNAME` file. DNS does not change.
+4. Push `main`. The **Deploy site** workflow builds, checks, and deploys. You can also start it from the **Actions** tab with **Run workflow**.
+5. Check the live site, then delete the Jekyll files listed below.
 
-Do steps 3 and 5 close together. I did not verify what GitHub serves between switching the source and the first successful workflow deploy. If you push the workflow before step 3, GitHub's built-in Jekyll build still runs and deploys, and I expect the workflow's deploy job to fail.
+Do steps 2 and 4 close together. I did not verify what GitHub serves between switching the source and the first successful workflow deploy. If you push the workflow before step 2, GitHub's built-in Jekyll build still runs and deploys, and I expect the workflow's deploy job to fail.
 
 If you want to stop here for a while, use `make preview` locally and leave GitHub as it is. GitHub keeps building with Jekyll, and the two outputs match on 31 of 34 pages.
 

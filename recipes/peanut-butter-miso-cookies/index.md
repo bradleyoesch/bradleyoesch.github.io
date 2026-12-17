@@ -7,9 +7,10 @@
 - Yield: ??
 - Modified from: [NYT](https://www.thebakerchick.com/peanut-butter-miso-cookies/)
 
+<!--
 ![](./hero.jpg){:width="600px"}
 <br />
-_<sup>Image source: <https://example.com></sup>_
+_<sup>Image source: <https://example.com></sup>_ -->
 
 ## Inventory
 
