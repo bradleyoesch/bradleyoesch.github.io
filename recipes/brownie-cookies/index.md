@@ -16,7 +16,7 @@ _<sup>Image source: <https://richanddelish.com></sup>_
 
 ### Ingredients
 
-- ¾ cup + 1 T (116g) **all-purpose flour**
+- ¾ cup + 3 T (116g) **all-purpose flour**
 - ¾ tsp **baking powder**
 - 3 large **eggs**
 - 1¼ cup (250g) **granulated sugar**
@@ -25,7 +25,7 @@ _<sup>Image source: <https://richanddelish.com></sup>_
 - 1 tsp **vanilla extract**
 - 5 T (70g) **unsalted butter**
 - 8oz (226g) **semi-sweet chocolate**
-- ¼ cup (25g) unsweetened **cocoa powder**
+- ¼ cup + 1 T (25g) unsweetened **cocoa powder**
 
 ### Special Equipment
 
@@ -46,7 +46,7 @@ _Note: does not need to be refrigerated before baking_
 1. Preheat oven to 350°F
 1. In medium bowl
     1. Mix
-        - **¾ cup + 1 T (116g) all-purpose flour**
+        - **¾ cup + 3 T (116g) all-purpose flour**
         - **¾ tsp baking powder**
 1. In large bowl _(meanwhile melt butter/chocolate, see below)_
     1. 6-8 min - beat on med-high till pale, 2x volume
@@ -61,7 +61,7 @@ _Note: does not need to be refrigerated before baking_
         - **5 T (70g) unsalted butter**
         - **8oz (226g) semi-sweet chocolate**
     1. Once melted, off heat, whisk in to butter/chocolate
-        - **¼ cup (25g) unsweetened cocoa powder**
+        - **¼ cup + 1 T (25g) unsweetened cocoa powder**
 1. Mix **butter/chocolate** into **egg mixture** on low
 1. Mix **flour/powder** in on low
 

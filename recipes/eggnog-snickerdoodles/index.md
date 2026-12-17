@@ -18,7 +18,7 @@ _<sup>Image source: <https://nytimes.com></sup>_
 
 #### Dough
 
-- 3½ cups (445g) **all-purpose flour**
+- 3½ cups + 1 T (445g) **all-purpose flour**
 - 2 tsp **cream of tartar**
 - 1 tsp **baking soda**
 - 2 tsp **ground nutmeg**
@@ -46,7 +46,7 @@ _<sup>Image source: <https://nytimes.com></sup>_
 
 1. In medium bowl
     1. Mix
-        - **3½ cups (445g) all-purpose flour**
+        - **3½ cups + 1 T (445g) all-purpose flour**
         - **2 tsp cream of tartar**
         - **1 tsp baking soda**
         - **2 tsp ground nutmeg**

@@ -16,7 +16,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 ### Ingredients
 
-- 1 cup (130g) **pecans**
+- 1 cup (105g) **pecans**
 - 8oz (226g) semi-sweet or bittersweet **chocolate bars**
 - 1 cup (226g; 2 sticks) **unsalted butter**
 - 2½ cups (313g) **all-purpose flour**
@@ -54,7 +54,7 @@ _Preheat oven to 300°F_
 #### Toast Pecans
 
 1. On parchment-lined baking sheet
-    - **1 cup (130g) pecans**
+    - **1 cup (105g) pecans**
 1. 5-7 min - toast at 350°F
 1. 5+ min - let cool
 

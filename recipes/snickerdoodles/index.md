@@ -22,14 +22,14 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 - 1 tsp **baking soda**
 - 1½ tsp **ground cinnamon**
 - ½ tsp **kosher salt**
-- 1 cup (230g; 2 sticks) **unsalted butter**, room temperature
+- 1 cup (226g; 2 sticks) **unsalted butter**, room temperature
 - 1⅓ cup (267g) **granulated sugar**
 - 1 **large egg** + 1 **large egg yolk**, room temperature
 - 2 tsp **vanilla extract**
 
 #### Topping
 
-- ⅓ cup (70g) **granulated sugar**
+- ⅓ cup (67g) **granulated sugar**
 - 1 tsp **ground cinnamon**
 
 ### Special Equipment
@@ -47,7 +47,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 1. Preheat oven to 350°F
 1. In small bowl
-    - **⅓ cup (70g) granulated sugar**
+    - **⅓ cup (67g) granulated sugar**
     - **1 tsp ground cinnamon**
 1. In medium bowl
     - **3 cups (375g) all-purpose flour**
@@ -57,7 +57,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
     - **½ tsp kosher salt**
 1. In large bowl
     1. 2 min - beat on high, until smooth and creamy
-        - **1 cup (230g; 2 sticks) unsalted butter**
+        - **1 cup (226g; 2 sticks) unsalted butter**
         - **1⅓ cup (267g) granulated sugar**
     1. Beat on med-high
         - **1 large egg**

@@ -17,17 +17,17 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 ### Ingredients
 
 - 1 cup (125g) **all-purpose flour**
-- ½ cup + 2 T (50g) **unsweetened cocoa powder**
+- ½ cup + 1½ T (50g) **unsweetened cocoa powder**
 - 1 tsp **baking soda**
 - ¼ tsp **kosher salt** (morton's)
-- ½ cup (1 stick; 115g) **unsalted butter**, room temperature
+- ½ cup (1 stick; 113g) **unsalted butter**, room temperature
 - ½ cup (100g) **granulated sugar**
 - ½ cup (100g) packed **light brown sugar**
 - 1 large **egg**, room temperature
 - 1 tsp **vanilla extract**
-- 1 cup (180g) mini or regular size **semi-sweet chocolate chips**
-- 3 T (35g) **granulated sugar**, for rolling
-- 1 cup (120g) **confectioners’ sugar**, for rolling
+- 1 cup (170g) mini or regular size **semi-sweet chocolate chips**
+- 3 T (38g) **granulated sugar**, for rolling
+- 1 cup (113g) **confectioners’ sugar**, for rolling
 
 ### Special Equipment
 
@@ -43,12 +43,12 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 1. In medium bowl
     - **1 cup (125g) all-purpose flour**
-    - **½ cup + 2 T (50g) unsweetened cocoa powder**
+    - **½ cup + 1½ T (50g) unsweetened cocoa powder**
     - **1 tsp baking soda**
     - **¼ tsp kosher salt**
 1. In medium bowl
     1. 2-3 min - beat on med-high until fluffy and light in color
-        - **½ cup (1 stick; 115g) unsalted butter, room temperature**
+        - **½ cup (1 stick; 113g) unsalted butter, room temperature**
         - **½ cup (100g) granulated sugar**
         - **½ cup (100g) packed light brown sugar**
     1. Beat on high
@@ -58,7 +58,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
     1. Add **dries** to **wets**
     1. Dough will be very sticky
 1. Hand mix
-    - **1 cup (180g) mini or regular size semi-sweet chocolate chips**
+    - **1 cup (170g) mini or regular size semi-sweet chocolate chips**
 
 ### Chill
 
@@ -71,9 +71,9 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 1. Preheat oven to 350°F
 1. Line baking sheet with parchment paper
 1. In small bowl
-    - **3 T (35g) granulated sugar**
+    - **3 T (38g) granulated sugar**
 1. In small bowl
-    - **1 cup (120g) confectioners’ sugar**
+    - **1 cup (113g) confectioners’ sugar**
 1. Scoop dough into 1½ T (35g) balls
     1. Roll lightly in **granulated sugar**
     1. Roll generously in **confectioners’ sugar**

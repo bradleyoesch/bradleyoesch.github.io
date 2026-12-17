@@ -41,9 +41,9 @@ _To grease cake pan_
 - 5 T **milk**
 - 4 T **unsweetened cocoa powder**
 - ¼ tsp **kosher salt**
-- 4 cups (480g) **powdered sugar**
+- 4 cups (452g) **powdered sugar**
 - 1½ tsp **vanilla extract**
-- 1 cup (130g) **pecans**
+- 1 cup (105g) **pecans**
 
 ### Special Equipment
 
@@ -112,7 +112,7 @@ _To grease cake pan_
 #### Prepare icing
 
 1. Sift
-    - **4 cups (480g) powdered sugar**
+    - **4 cups (452g) powdered sugar**
 1. With around 5 min bake time left, in small saucepan
     1. Whisk, bring to just boiling, take off heat
         - **6 T (¾ stick; ⅜ cup) margarine**

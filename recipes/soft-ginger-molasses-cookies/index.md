@@ -29,7 +29,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 - ⅓ cup (80ml) unsulphured or dark **molasses**
 - 1 large **egg**, room temperature
 - 2 tsp **vanilla extract**
-- ⅓ cup (65g) **granulated or coarse sugar**, for rolling
+- ⅓ cup (67g) **granulated or coarse sugar**, for rolling
 
 ### Special Equipment
 
@@ -76,7 +76,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 1. Remove **cookie dough** from refridgerator
     1. _If dough chilled longer than 2 hours, let rest at room temperature for at least 30 min_
 1. In small bowl
-    - **⅓ cup (65g) granulated or coarse sugar**
+    - **⅓ cup (67g) granulated or coarse sugar**
 1. Roll into 24g balls
     1. Roll in **sugar**
 1. Arrange on baking sheet 3" apart

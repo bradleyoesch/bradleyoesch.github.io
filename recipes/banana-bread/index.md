@@ -16,7 +16,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 
 ### Ingredients
 
-- 1¾ cups (210g) **all-purpose flour**
+- 1⅔ cups (210g) **all-purpose flour**
 - 1 tsp **baking soda**
 - ¼ tsp **baking powder**
 - ½ tsp **ground cinnamon**
@@ -48,7 +48,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 1. Preheat oven to 325°F with a rack in the lower third
 1. Spray loaf pan with non-stick spray and line with parchment paper
 1. Large bowl, whisk
-    - **1¾ cups (210g) all-purpose flour**
+    - **1⅔ cups (210g) all-purpose flour**
     - **1 tsp baking soda**
     - **¼ tsp baking powder**
     - **½ tsp ground cinnamon**

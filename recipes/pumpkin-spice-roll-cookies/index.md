@@ -37,7 +37,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 #### Maple Icing
 
-- 2 T (30g) **unsalted butter**
+- 2 T (28g) **unsalted butter**
 - ⅓ cup (80ml) pure **maple syrup**
 - 1 cup (112g) **confectioners' sugar**
 - Pinch of **kosher salt**
@@ -131,7 +131,7 @@ _Preheat oven to 350°F_
         - **1 cup (112g) confectioners' sugar**
 1. In small saucepan
     1. Melt over low
-        - **2 T (30g) unsalted butter**
+        - **2 T (28g) unsalted butter**
         - **⅓ cup (80ml) pure maple syrup**
     1. Remove from heat
     1. Whisk

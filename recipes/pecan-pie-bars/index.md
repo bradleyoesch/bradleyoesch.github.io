@@ -17,7 +17,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 #### Crust
 
-- ½ cup (115g; 1 stick) **unsalted butter**
+- ½ cup (113g; 1 stick) **unsalted butter**
 - ¼ cup (50g) **granulated sugar**
 - ½ tsp **vanilla extract**
 - ¼ tsp **kosher salt**
@@ -25,7 +25,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 #### Topping
 
-- ½ cup (115g) **unsalted butter**
+- ½ cup (113g) **unsalted butter**
 - ½ cup (100g) packed light or dark **brown sugar** (preferably dark)
 - ½ cup (120ml) **maple syrup**
 - 2 T **heavy cream**
@@ -49,7 +49,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 1. Prepare 8x8 pan with **non-stick spray** and/or parchment paper
 
 
-1. Brown **½ cup (115g; 1 stick) unsalted butter**
+1. Brown **½ cup (113g; 1 stick) unsalted butter**
     1. 5 min - cool
 1. In medium bowl
     - **Browned butter**
@@ -74,7 +74,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
     1. Whisk **2 eggs** until homogenous
 1. In medium saucepan
     1. Melt
-        - **½ cup (115g) unsalted butter**
+        - **½ cup (113g) unsalted butter**
         - **½ cup (100g) packed light or dark brown sugar**
         - **½ cup (120ml) maple syrup**
         - **2 T heavy cream**
