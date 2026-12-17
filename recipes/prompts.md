@@ -3,7 +3,7 @@
 Some prompts related to recipes etc.
 
 <details>
-<summary><strong>Recipe Converter</strong> - copy/paste recipe to simplify</summary>
+<summary><strong>Recipe Converter</strong> (<span class="copy-link" onclick="copyPrompt(event)">copy</span>)</summary>
 <pre>
 At the end of this prompt is a freeform English recipe copied from the internet. Convert the recipe using the following rules:
 
@@ -124,3 +124,29 @@ Bake
 Recipe:
 </pre>
 </details>
+
+<script>
+// Copies the <pre> in the same <details> as the clicked copy link.
+function copyPrompt(event) {
+  // Clicking inside <summary> would otherwise open or close the details.
+  event.preventDefault();
+  const link = event.currentTarget;
+  const text = link.closest("details").querySelector("pre").textContent;
+  const done = () => {
+    link.textContent = "copied";
+    setTimeout(() => { link.textContent = "copy"; }, 2000);
+  };
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(text).then(done);
+    return;
+  }
+  // navigator.clipboard only exists over HTTPS or on localhost, so use the older copy command otherwise.
+  const area = document.createElement("textarea");
+  area.value = text;
+  document.body.append(area);
+  area.select();
+  document.execCommand("copy");
+  area.remove();
+  done();
+}
+</script>

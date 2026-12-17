@@ -19,6 +19,7 @@ The site will be available at `http://localhost:4000`. It rebuilds when a file c
 ```bash
 make build   # build the site into _site/
 make check   # build, then fail if any local link or image is broken
+make test    # run the browser tests in tests/ (needs Google Chrome)
 ```
 
 Pushing to `main` runs `.github/workflows/pages.yml`, which runs the same check as `make check` and deploys `_site/` to GitHub Pages.

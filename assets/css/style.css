@@ -427,6 +427,20 @@ a:hover, a:active, a:focus, a:visited {
     color: #3179b5
 }
 
+/**
+ * clickable text styled like a link, such as the copy link on the prompts page
+ */
+
+.copy-link {
+    color: #1254b2;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.copy-link:hover {
+    color: #3179b5;
+}
+
 p {
   margin: .5rem 0;
 }

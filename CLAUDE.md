@@ -12,8 +12,9 @@ Bradley Oesch's personal website, live at `pages.bradleyoesch.com`. `build.py` r
 * `make build` - builds the site into `_site/` (not committed)
 * `make check` - builds, then fails if any local link or image is broken. The deploy workflow runs the same check, so run it before committing content changes
 * `make recipe` - interactive script to scaffold a recipe (see Recipe System)
+* `make test` - runs the browser tests in `tests/` (the copy link on `recipes/prompts.md`). Playwright drives the installed Google Chrome, so Chrome must be installed. Deploys do not run these tests
 
-The first `make` target creates `.venv` and installs `requirements.txt`. There is no test suite or linter.
+The first `make` target creates `.venv` and installs `requirements.txt`; `make test` also installs `requirements-dev.txt`. There is no linter.
 
 ## How the build works
 
