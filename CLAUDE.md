@@ -19,11 +19,20 @@ Jekyll-based GitHub Pages site for Bradley Oesch's personal website, live at `pa
 `make recipe` handles scaffolding, but after creating a recipe you still need to:
 1. Fill out `recipes/<recipe-dir>/index.md` using the template format
 2. Add a `hero.jpg` image to the recipe directory (or comment out the image line)
-3. Move the entry in `recipes/index.md` from `## Uncategorized` to the correct `###` category (Breakfast, Marinades, Meals, Sides, Desserts, Drinks)
+3. Move the entry in `recipes/index.md` from `## Uncategorized` to the correct `###` category (Breakfast, Marinades, Meals, Desserts, Drinks), then delete the `## Uncategorized` heading if it is empty
+
+### Replacing a recipe
+
+Replacing a recipe means swapping in a new version of the same dish while keeping its directory, URL, and index entry. Never delete the old version:
+1. Rename the current `index.md` to `index-yyyymmdd.md` in the same directory, using the date it is being replaced (today)
+2. Write the new version as `index.md`
+3. Keep `hero.jpg` unless there is a new image
+
+`make recipe` with an existing title and answering `y` does step 1 and copies the template into a new `index.md`. Never use or reintroduce `index-v1.md`-style names.
 
 ### Recipe index format
 
-Categories in `recipes/index.md` use `###` headings (not `##`). The only `##` heading is `## Uncategorized` at the bottom, which is where `new.sh` appends new entries. Entries within each category are alphabetically sorted.
+Categories in `recipes/index.md` use `###` headings (not `##`). `new.sh` appends new entries under a `## Uncategorized` heading at the bottom, creating it if missing. Entries within each category are alphabetically sorted.
 
 ### Recipe content conventions
 

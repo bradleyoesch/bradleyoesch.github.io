@@ -19,18 +19,24 @@ dir="${title_lowercased// /-}"
 
 file="recipes/$dir/index.md"
 
-# if the directory already exists, remove it if forcing, otherwise exit
+# if the recipe already exists, archive its index.md as index-yyyymmdd.md if replacing, otherwise exit
 overwriting=false
 if [[ -e "recipes/$dir" ]]; then
 
-    echo "Overwrite recipes/$dir? (y/n [n])"
+    archive="recipes/$dir/index-$(date +%Y%m%d).md"
+
+    echo "Replace recipes/$dir? The current index.md will be saved as $archive (y/n [n])"
     read force
 
     [[ "$force" == "y" ]] && force=true || force=false
 
     if [[ $force == true ]]; then
-        echo "${WARN}Removing recipes/$dir to overwrite${RESET}"
-        rm -rf "recipes/$dir"
+        if [[ -e "$archive" ]]; then
+            echo "${ERROR}$archive already exists, exiting${RESET}"
+            exit 1
+        fi
+        echo "${WARN}Saving recipes/$dir/index.md as $archive${RESET}"
+        mv "$file" "$archive"
         overwriting=true
     else
         echo "${ERROR}Exiting${RESET}"
@@ -39,7 +45,7 @@ if [[ -e "recipes/$dir" ]]; then
 fi
 
 # make the directory, copy the template, replace the title
-mkdir "recipes/$dir"
+mkdir -p "recipes/$dir"
 cp recipes/template.md $file
 sed -i "" "s/TEMPLATE/$title/g" $file
 
