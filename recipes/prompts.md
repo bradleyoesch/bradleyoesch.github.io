@@ -3,36 +3,36 @@
 Some prompts related to recipes etc.
 
 <details>
-<summary><strong>Recipe Converter</strong> - copy/paste recipe to simplify into <a href="https://markdownlivepreview.com/" target="_blank" rel="noreferrer">markdown</a></summary>
+<summary><strong>Recipe Converter</strong> - copy/paste recipe to simplify</summary>
 <pre>
-At the end of this prompt in the &lt;recipe&gt; tag is a freeform English recipe copied from the internet. Convert the recipe using the following rules:
+At the end of this prompt is a freeform English recipe copied from the internet. Convert the recipe using the following rules:
 
 # General
-- Break the recipe into high-level sections with clear headers, each can have sub sections/headers:
-  - Ingredients
-  - Equipment
+- Use this structure, leaving out parts that don't apply:
+  - Title: the name of the recipe
+  - Overview bullets, directly under the title with no header
+  - Inventory
+    - Ingredients
+    - Special Equipment
   - Instructions
-  - Nutrition facts
+  - Notes
+    - Storage
 - Infer equipment from context if not explicitly listed.
 - All content and output must remain in English.
-- Include a title with the name of the recipe
 - Remove any extraneous description sections or extras that may come from copy/pasting from an internet source
-- The output should be in a markdown block
-example:
-```markdown
-# output
-```
 
 # Overview
-- Include the following values if available, as bullets
-  - Prep time
-  - Cook time (if applicable)
-  - Chill time (if applicable)
+- Include the following values if available, as bullets in this order, with times in minutes
   - Total time
+    - Prep time (nested under Total time)
+    - Cook time (nested under Total time; also used for bake time)
+    - Chill time (nested under Total time, if applicable)
+    - Post-cook time (nested under Total time, if applicable, such as cooling)
   - Yield
+  - Modified from: the source's name and URL, if given
 
 # Ingredients
-- Maintain any grouping
+- Keep the source's ingredient groups as subheaders (e.g. Dough, Topping)
 - Standardize units:
   - Teaspoon -> tsp
   - Tablespoon -> T
@@ -40,22 +40,38 @@ example:
 - Units:
   - Keep all units and ingredients unchanged with exceptions:
     - For sugars, flours, cocoa powder
-      - If multiple units are given and includes grams (e.g. cups + grams), keep only grams
+      - If both volume and grams are given, keep both and drop any other units
       - If no grams are listed, keep units unchanged
-      - Example: `2½ cups (313g) all-purpose flour` -> `313g all-purpose flour`
+      - Example: `2½ cups (313g / 11 oz) all-purpose flour` -> `2½ cups (313g) all-purpose flour`
     - For butter
-      - Convert cups to tablespoons
-      - Add number of sticks, where 8 tablespoons = 1 stick
+      - Format as `X cup(s) (Yg; Z sticks) unsalted butter`
+      - Use T instead of cups for less than ½ cup, where 8 T = ½ cup = 1 stick
       - Include grams if already given
-      - Example: `1 cup (226g) unsalted butter -> `2 T (226g; 2 sticks) unsalted butter`
+      - Example: `1 cup (226g) unsalted butter` -> `1 cup (226g; 2 sticks) unsalted butter`
+      - Example: `5 tablespoons (70g) unsalted butter` -> `5 T (70g) unsalted butter`
     - For liquids
       - If multiple units are given and includes milliliters (ml), remove milliliters and keep the other units unchanged
-- Bold ingredient names throughout recipe
-  - Example: `1 tsp baking powder` -> `1 tsp **baking powder**`
-- If an ingredient contains a plus sign (+) or the word "plus" or indicates it's split or has an additional amount, italicize, suffix with " ^", and add a footnote
+- Use these ingredient names when they apply:
+  - all-purpose flour
+  - cloves garlic
+  - dried bay leaf
+  - extra-virgin olive oil
+  - freshly ground black pepper
+  - ground allspice, ground cinnamon, ground cloves, ground ginger, ground nutmeg, ground turmeric
+  - kosher salt
+  - large egg
+  - neutral oil
+  - packed light or dark brown sugar
+  - semi-sweet
+  - stalks celery
+  - unsweetened cocoa powder
+  - vanilla extract
+  - X can
+  - X" piece ginger
+- If an ingredient contains a plus sign (+) or the word "plus" or indicates it's split or has an additional amount, suffix with " ^" and add a footnote
   - Footnote text: "Ingredients marked with ^ should be verified"
   - Do not include footnote if no ingredients needed the footnote
-  - Example: `½ cup + 2 T (50g) unsweetened cocoa powder` -> `*½ cup + 2 T (50g) unsweetened cocoa powder* ^`
+  - Example: `½ cup + 2 T (50g) unsweetened cocoa powder` -> `½ cup + 2 T (50g) unsweetened cocoa powder ^`
 - Remove text that indicates spooned & leveled
 - Shorten indicators for temperature to just the temperature
   - Example: `softened to room temperature` -> `room temperature`
@@ -65,11 +81,16 @@ example:
   - Example: `cold after putting in fridge for awhile` -> `chilled`
 - Preserve other ingredients and formatting as-is.
 
-# Equipment
+# Special Equipment
 - List any bowls, mixers, pans, whisks, etc. explicitly mentioned or clearly implied, including sizes
 
 # Instructions
-- Split into logical sections with short headers if appropriate (e.g. "Mix dries", "Prepare icing", "Bake").
+- Split into these sections, in this order, leaving out ones that don't apply:
+  - Prepare
+  - Pre-bake
+  - Bake or Cook
+  - Chill
+  - Post-bake or Post-cook
 - Use outline format:
   - Numbered top-level actions.
   - Sub-numbered sub-steps.
@@ -79,39 +100,27 @@ example:
 - Instructions must include ingredient amounts and units.
 - Be concise. Add new lines for each major action, ingredient, or note.
 - Extract and clearly state all cook/bake times and temperatures.
+- Start a timed step with its time, as `N min - action`
+  - Example: `10-11 min - bake at 350°F`
 
 ## Example instructions format:
 
-```markdown
-1. In small bowl  
-   1. Whisk  
-      * 188g all-purpose flour  
-      * ½ tsp baking powder  
-      * ½ tsp kosher salt
+Prepare
 
-2. In large bowl  
-   1. 1 min - beat on high until smooth and creamy  
-      * 2 sticks (230g; 1 cup) unsalted butter, room temperature  
+1. Preheat oven to 350°F
+2. In small bowl, whisk
+   - 1½ cups (188g) all-purpose flour
+   - ½ tsp baking powder
+   - ½ tsp kosher salt
+3. In large bowl
+   1. 2 min - beat on high until smooth and creamy
+      - 1 cup (226g; 2 sticks) unsalted butter, room temperature
    ...
-```
 
-# Nutrition facts
+Bake
 
-- Estimate the nutrition facts
-- Format in a table
-- Give the amount and %DV
-- Only include for the following values:
-  - Serving size
-  - Calories
-  - Fat
-  - Protein
-  - Carbohydrates
-  - Cholesterol
-  - Sodium
-  - Sugar
-- Include a bulleted quick summary, contributors, overall health, etc
+1. 10-11 min - bake at 350°F
 
-&lt;recipe&gt;
-&lt;/recipe&gt;
+Recipe:
 </pre>
 </details>
