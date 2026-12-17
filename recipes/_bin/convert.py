@@ -1,23 +1,24 @@
 #!/usr/bin/env python3
-"""Convert recipe amounts between volume and grams using recipes/weights.md.
+"""Convert recipe amounts between volume and grams using weights.toml.
 
 Usage:
-    python3 recipes/convert.py <ingredient> <amount>
+    python3 recipes/_bin/convert.py <ingredient> <amount>
 
 Examples:
-    python3 recipes/convert.py all-purpose flour "1 cup + 3 T"   # volume to grams
-    python3 recipes/convert.py butter 113g                       # grams to volume
-    python3 recipes/convert.py egg 2                             # count to grams
+    python3 recipes/_bin/convert.py all-purpose flour "1 cup + 3 T"   # volume to grams
+    python3 recipes/_bin/convert.py butter 113g                       # grams to volume
+    python3 recipes/_bin/convert.py egg 2                             # count to grams
 
 Volumes use cup(s), T, and tsp, joined with "+". Amounts can use unicode
 fractions (1⅔) or slashes (1 2/3).
 """
 import re
 import sys
+import tomllib
 import unicodedata
 from pathlib import Path
 
-WEIGHTS = Path(__file__).with_name("weights.md")
+WEIGHTS = Path(__file__).with_name("weights.toml")
 
 # Names used in recipes that differ from the chart's names
 ALIASES = {
@@ -48,12 +49,16 @@ def words(text):
 
 
 def load_chart():
-    rows = []
-    for line in WEIGHTS.read_text(encoding="utf-8").splitlines():
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) == 3 and re.match(r"^\d", cells[2]):
-            rows.append(cells)
-    return rows
+    """Return (name, volume, grams) rows, where grams is a number or a [low, high] range."""
+    with WEIGHTS.open("rb") as f:
+        sections = tomllib.load(f)
+    return [(name, volume, grams)
+            for section in sections.values()
+            for name, (volume, grams) in section.items()]
+
+
+def fmt_grams(grams):
+    return " to ".join(map(str, grams)) if isinstance(grams, list) else str(grams)
 
 
 def find(rows, query):
@@ -67,7 +72,7 @@ def find(rows, query):
     if len(names) == 1:
         return matches[0]
     if not names:
-        sys.exit(f"No ingredient in weights.md matches '{query}'")
+        sys.exit(f"No ingredient in weights.toml matches '{query}'")
     sys.exit(f"'{query}' matches several ingredients, be more specific:\n  " + "\n  ".join(names))
 
 
@@ -99,8 +104,8 @@ def parse_volume(text):
 def chart_rate(row):
     """Return (grams per tsp, None) for volume rows or (None, grams per item) for count rows."""
     name, volume, grams = row
-    grams = [float(g) for g in re.findall(r"\d+", grams)]
-    grams = sum(grams) / len(grams)
+    if isinstance(grams, list):
+        grams = sum(grams) / len(grams)
     volume = re.sub(r"\(.*?\)", "", volume).strip()
     tsp = parse_volume(volume)
     if tsp:
@@ -162,7 +167,7 @@ def main():
     ingredient, amount = " ".join(sys.argv[1:-1]), sys.argv[-1]
     row = find(load_chart(), ingredient)
     g_per_tsp, g_per_item = chart_rate(row)
-    print(f"{row[0]}: {row[1]} = {row[2]}g")
+    print(f"{row[0]}: {row[1]} = {fmt_grams(row[2])}g")
 
     grams_match = re.fullmatch(r"\s*([\d.]+)\s*g\s*", amount)
     if grams_match:

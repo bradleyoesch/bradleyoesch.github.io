@@ -10,7 +10,7 @@ check: $(VENV)/.installed
 	$(PYTHON) build.py check
 
 recipe:
-	./recipes/new.sh
+	./recipes/_bin/new.sh
 
 run: $(VENV)/.installed
 	$(PYTHON) build.py serve

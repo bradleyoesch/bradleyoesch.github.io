@@ -46,7 +46,7 @@ fi
 
 # make the directory, copy the template, replace the title
 mkdir -p "recipes/$dir"
-cp recipes/template.md $file
+cp recipes/_bin/template.md $file
 sed -i "" "s/TEMPLATE/$title/g" $file
 
 # if we're overwriting, assume we've already done this and skip

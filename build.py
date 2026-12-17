@@ -31,8 +31,8 @@ PORT = 4000
 
 # Directories starting with "_" or "." are skipped too.
 SKIP_DIRS = {"docs", "node_modules"}
-# Repository docs and the recipe template that new.sh copies, not pages.
-SKIP_FILES = {"README.md", "CLAUDE.md", "AGENTS.md", "recipes/template.md"}
+# Repository docs, not pages.
+SKIP_FILES = {"README.md", "CLAUDE.md", "AGENTS.md"}
 ASSET_SUFFIXES = {".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".ico", ".css"}
 
 # Heading ids, typographic quotes and dashes, tables, and {:attr="value"} attributes,

@@ -19,7 +19,7 @@ The first `make` target creates `.venv` and installs `requirements.txt`. There i
 
 * Every `.md` file becomes an `.html` file at the same path, so `foo/index.md` is served at `/foo/` and `foo/bar.md` at `/foo/bar`
 * Files whose suffix is in `ASSET_SUFFIXES` (images and `.css`) are copied as they are. Other files, such as `.py` and `.sh`, are not published
-* Directories starting with `_` or `.`, plus those in `SKIP_DIRS` (`docs/`), are not published. Files in `SKIP_FILES` (repository docs and `recipes/template.md`) are not published either, so add any new non-page Markdown file there
+* Directories starting with `_` or `.`, plus those in `SKIP_DIRS` (`docs/`), are not published. Files in `SKIP_FILES` (repository docs) are not published either. Internal recipe files go in `recipes/_bin/` (scripts and their data) or `recipes/_docs/` (notes), so they are never published
 * Every page shares one HTML template and `assets/css/style.css`. Front matter is optional, and only three keys are read:
     * `title` sets the page title, which otherwise defaults to the first heading
     * `layout: home` drops the `<article>` wrapper (used only by the root `index.md`)
@@ -35,7 +35,7 @@ The first `make` target creates `.venv` and installs `requirements.txt`. There i
 ### Adding a recipe
 
 `make recipe` handles scaffolding, but after creating a recipe you still need to:
-1. Fill out `recipes/<recipe-dir>/index.md` using the template format
+1. Fill out `recipes/<recipe-dir>/index.md` using the template format in `recipes/_bin/template.md`
 2. Add a `hero.jpg` image to the recipe directory (or comment out the image line)
 3. Move the entry in `recipes/index.md` from `## Uncategorized` to the correct `###` category (Breakfast, Marinades, Meals, Desserts, Drinks), then delete the `## Uncategorized` heading if it is empty
 
@@ -56,8 +56,8 @@ Categories in `recipes/index.md` use `###` headings (not `##`). Entries within e
 
 * Ingredients are bolded inline within instructions (e.g., `**4 large eggs**`)
 * Measurements include both volume and weight where applicable (e.g., `1 cup (200g)`)
-    * The table in `recipes/weights.md` is the only source of conversion numbers. Change numbers there, not in this file or the script
-    * Check conversion math with `python3 recipes/convert.py <ingredient> <amount>` (e.g., `flour 151g` or `butter "2 T"`), which reads that table
-* Ingredient names follow `recipes/consistency.md` (e.g., `kosher salt`, `neutral oil`)
+    * `recipes/_bin/weights.toml` is the only source of conversion numbers. Change numbers there, not in this file or the script
+    * Check conversion math with `python3 recipes/_bin/convert.py <ingredient> <amount>` (e.g., `flour 151g` or `butter "2 T"`), which reads that file
+* Ingredient names follow `recipes/_docs/consistency.md` (e.g., `kosher salt`, `neutral oil`)
 * Unicode fractions are used (⅛ ¼ ⅓ ½ ⅔ ¾), not decimal or spelled-out fractions
 * Template sections (Prepare/Cook or Bake/Post-cook or Post-bake) are kept or removed as appropriate for the recipe
