@@ -11,7 +11,24 @@ Bradley Oesch's personal website, live at `pages.bradleyoesch.com`. `build.py` r
 * `make run` - serves the site at `http://localhost:4000` and rebuilds when a file changes (refresh the browser; there is no live reload)
 * `make build` - builds the site into `_site/` (not committed)
 * `make check` - builds, then fails if any local link or image is broken. The deploy workflow runs the same check, so run it before committing content changes
-* `make recipe` - interactive script to create a new recipe (prompts for title, creates directory, copies template, adds to index under "Uncategorized")
+* `make recipe` - interactive script to scaffold a recipe (see Recipe System)
+
+The first `make` target creates `.venv` and installs `requirements.txt`. There is no test suite or linter.
+
+## How the build works
+
+* Every `.md` file becomes an `.html` file at the same path, so `foo/index.md` is served at `/foo/` and `foo/bar.md` at `/foo/bar`
+* Files whose suffix is in `ASSET_SUFFIXES` (images and `.css`) are copied as they are. Other files, such as `.py` and `.sh`, are not published
+* Directories starting with `_` or `.`, plus those in `SKIP_DIRS` (`docs/`), are not published. Files in `SKIP_FILES` (repository docs and `recipes/template.md`) are not published either, so add any new non-page Markdown file there
+* Every page shares one HTML template and `assets/css/style.css`. Front matter is optional, and only three keys are read:
+    * `title` sets the page title, which otherwise defaults to the first heading
+    * `layout: home` drops the `<article>` wrapper (used only by the root `index.md`)
+    * `class` sets a class on `<body>` for page-specific CSS (for example, `drivetone`)
+* Python-Markdown runs with `attr_list`, `tables`, `toc`, `smarty`, and `sane_lists`. `attr_list` supports kramdown-style `{:width="600px"}`. `fenced_code` is deliberately off, so use indented code blocks or raw HTML
+* Python-Markdown is stricter than kramdown about lists:
+    * Nested lists use 4-space indents
+    * A list needs a blank line before it when it follows a paragraph line
+    * Avoid blank lines between items of one list, because they wrap the neighboring items in `<p>` and add spacing
 
 ## Recipe System
 
@@ -33,18 +50,14 @@ Replacing a recipe means swapping in a new version of the same dish while keepin
 
 ### Recipe index format
 
-Categories in `recipes/index.md` use `###` headings (not `##`). `new.sh` appends new entries under a `## Uncategorized` heading at the bottom, creating it if missing. Entries within each category are alphabetically sorted.
+Categories in `recipes/index.md` use `###` headings (not `##`). Entries within each category are alphabetically sorted.
 
 ### Recipe content conventions
 
 * Ingredients are bolded inline within instructions (e.g., `**4 large eggs**`)
 * Measurements include both volume and weight where applicable (e.g., `1 cup (200g)`)
-  * The table in `recipes/weights.md` is the only source of conversion numbers. Change numbers there, not in this file or the script
-  * Check conversion math with `python3 recipes/convert.py <ingredient> <amount>` (e.g., `flour 151g` or `butter "2 T"`), which reads that table
+    * The table in `recipes/weights.md` is the only source of conversion numbers. Change numbers there, not in this file or the script
+    * Check conversion math with `python3 recipes/convert.py <ingredient> <amount>` (e.g., `flour 151g` or `butter "2 T"`), which reads that table
 * Ingredient names follow `recipes/consistency.md` (e.g., `kosher salt`, `neutral oil`)
-* Markdown is rendered by Python-Markdown, which is stricter than kramdown about lists:
-  * Nested lists use 4-space indents
-  * A list needs a blank line before it when it follows a paragraph line
-  * Avoid blank lines between items of one list, because they wrap the neighboring items in `<p>` and add spacing
 * Unicode fractions are used (⅛ ¼ ⅓ ½ ⅔ ¾), not decimal or spelled-out fractions
 * Template sections (Prepare/Cook or Bake/Post-cook or Post-bake) are kept or removed as appropriate for the recipe
