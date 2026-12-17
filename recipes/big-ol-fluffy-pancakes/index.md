@@ -70,7 +70,7 @@ _<sup>Image source: <https://vice.com></sup>_
 1. To **flour mixture** in medium bowl
     1. Add **egg mixture**, mix until _just_ combined
 
-# Chill
+### Chill
 
 1. Refrigerate for 10 min
 

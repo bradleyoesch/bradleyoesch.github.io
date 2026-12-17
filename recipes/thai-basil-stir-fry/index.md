@@ -24,7 +24,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 - ½ **white onion**, chopped
 - 2 **bell peppers**, chopped
 - 1 cup **green beans**, chopped
-- 4 stalks **green onions**
+- 4 stalks **green onions**, sliced
 - **Red and green chili peppers**, minced (optional, for spice)
 
 #### Sauce
@@ -78,7 +78,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 
 ### Postpare
 
-1. Garnish with fresh **basil leaves** and sliced **peppers**
+1. Garnish with fresh **basil leaves**, sliced **green onions**, and sliced **peppers**
 1. Serve immediately with **rice**
 
 ## Notes

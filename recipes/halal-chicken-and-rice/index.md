@@ -29,7 +29,7 @@ _<sup>Image source: <https://yourhomebasedmom.com></sup>_
 - 1 tsp **smoked paprika**
 - ½ tsp **ground cumin**
 - ½ tsp **ground coriander**
-- **Freshly ground black pepper****
+- **Freshly ground black pepper**
 - 1 cup **basmati rice**
 - 1¼ cup **chicken broth** (or water)
 - **Kosher salt**
@@ -68,20 +68,20 @@ _<sup>Image source: <https://yourhomebasedmom.com></sup>_
 1. Finely dice
     - **⅛ white onion**
 1. In small bowl
-    - 5 T **mayonnaise**
-    - 5 T **plain greek yogurt**
-    - 1 T **freshly ground black pepper**
-    - 2 tsp **white vinegar**
-    - 2 tsp **lemon juice**
-    - 1 tsp **granulated sugar**
-    - Pinch of **MSG**
-    - Pinch of **dried oregano**
+    - **5 T mayonnaise**
+    - **5 T plain greek yogurt**
+    - **1 T freshly ground black pepper**
+    - **2 tsp white vinegar**
+    - **2 tsp lemon juice**
+    - **1 tsp granulated sugar**
+    - **Pinch of MSG**
+    - **Pinch of dried oregano**
     - **Herbs of choice**
     - **Kosher salt**
 
 ### Cook
 
-1. In medium skillet over medium-high
+1. In medium saucepan over medium-high
     - 5 min - until partially blackened and cooked through
         - **2 lbs marinaded, skinless, boneless chickin thighs**
     - 5 min - other side
@@ -99,7 +99,7 @@ _<sup>Image source: <https://yourhomebasedmom.com></sup>_
     1. 2 min - until lightly toasted
         - **1 cup basmati rice**
     1. Turn up to high, bring to boil
-        - **1 cup chicken broth (or water)**
+        - **1¼ cup chicken broth (or water)**
     1. 15 min - simmer on low
         - Plus 5 min rest off heat
 1. After removing rice, in same saucepan
@@ -110,4 +110,4 @@ _<sup>Image source: <https://yourhomebasedmom.com></sup>_
 
 ### Storage
 
-- Will keep in airtight container at room temperature or in the refridgerator for about a week
+- Will keep in airtight container in the refrigerator for 3-4 days
