@@ -30,7 +30,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 #### Filling
 
-- 3 T (43g) **unsalted butter**, melted, slightly cooled
+- 3 T (43g) **unsalted butter** (melted, slightly cooled)
 - ⅔ cup (135g) packed light or dark **brown sugar**
 - 2 tsp **pumpkin pie spice**<sup>[[x](https://sallysbakingaddiction.com/pumpkin-pie-spice/)]</sup>
 - 1 tsp **ground cinnamon**
@@ -90,7 +90,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
     1. Pat each into small rectangle
     1. Roll out each into 10x8" rectangle ¼" thick
 1. Spread
-    1. **Half of 3 T (43g) unsalted butter** on each
+    1. **Half of 3 T (43g) unsalted butter (melted, slightly cooled)** on each
 1. Sprinkle
     1. **Half of brown sugar / spice mixture** on each
     1. Pat down with back of a spoon

@@ -16,7 +16,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 
 ### Ingredients
 
-- ½ cup (113g; 1 stick) **unsalted butter**
+- ½ cup (113g; 1 stick) **unsalted butter** (melted, cooled)
 - ½ cup (100g) **packed light brown sugar**
 - ⅜ cup (75g) **granulated sugar**
 - 2 tsp **vanilla extract**
@@ -42,11 +42,9 @@ _<sup>Image source: <https://example.com></sup>_ -->
 
 ### Prepare
 
-1. Melt and let cool
-    - **½ cup (113g; 1 stick) unsalted butter**
 1. In large bowl
     1. ~1 min - whisk vigorously until it becomes a paste
-        - **Melted butter**
+        - **½ cup (113g; 1 stick) unsalted butter (melted, cooled)**
         - **½ cup (100g) packed light brown sugar**
         - **⅜ cup (75g) granulated sugar**
     1. Whisk until smooth

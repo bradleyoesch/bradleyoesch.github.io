@@ -18,7 +18,7 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 - 1 cup (105g) **pecans**
 - 8oz (226g) semi-sweet or bittersweet **chocolate bars**
-- 1 cup (226g; 2 sticks) **unsalted butter**
+- 1 cup (226g; 2 sticks) **unsalted butter** (browned, cooled 5-10 min)
 - 2½ cups (313g) **all-purpose flour**
 - 1 tsp **baking soda**
 - ¾ tsp **ground cinnamon**
@@ -44,13 +44,6 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 _Preheat oven to 300°F_
 
-#### Brown Butter
-
-1. In small saucepan
-    1. Brown **1 cup (226g; 2 sticks) unsalted butter**
-    1. In small bowl
-        1. 5 min _(10 min max)_ - let rest
-
 #### Toast Pecans
 
 1. On parchment-lined baking sheet
@@ -72,7 +65,7 @@ _Preheat oven to 300°F_
         - **½ tsp salt**
 1. In medium bowl
     1. Mix
-        - **Browned butter**
+        - **1 cup (226g; 2 sticks) unsalted butter (browned, cooled)**
         - **1⅛ cup (225g) packed light or dark brown sugar**
         - **⅜ cup (75g) granulated sugar**
     1. Mix
