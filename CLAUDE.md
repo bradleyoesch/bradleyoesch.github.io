@@ -4,12 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-Jekyll-based GitHub Pages site for Bradley Oesch's personal website, live at `pages.bradleyoesch.com`. Deploys automatically when changes are pushed to `main`.
+Bradley Oesch's personal website, live at `pages.bradleyoesch.com`. `build.py` renders every Markdown file to HTML with Python-Markdown, and `.github/workflows/pages.yml` deploys the result to GitHub Pages when `main` is pushed. `docs/static-site-alternatives.md` explains why this replaced Jekyll.
 
 ## Development Commands
 
-* `make setup` - one-time install of Jekyll dependencies via bundler
-* `make run` - starts dev server at `http://localhost:4000` with live reload
+* `make run` - serves the site at `http://localhost:4000` and rebuilds when a file changes (refresh the browser; there is no live reload)
+* `make build` - builds the site into `_site/` (not committed)
+* `make check` - builds, then fails if any local link or image is broken. The deploy workflow runs the same check, so run it before committing content changes
 * `make recipe` - interactive script to create a new recipe (prompts for title, creates directory, copies template, adds to index under "Uncategorized")
 
 ## Recipe System
@@ -41,5 +42,9 @@ Categories in `recipes/index.md` use `###` headings (not `##`). `new.sh` appends
   * The table in `recipes/weights.md` is the only source of conversion numbers. Change numbers there, not in this file or the script
   * Check conversion math with `python3 recipes/convert.py <ingredient> <amount>` (e.g., `flour 151g` or `butter "2 T"`), which reads that table
 * Ingredient names follow `recipes/consistency.md` (e.g., `kosher salt`, `neutral oil`)
+* Markdown is rendered by Python-Markdown, which is stricter than kramdown about lists:
+  * Nested lists use 4-space indents
+  * A list needs a blank line before it when it follows a paragraph line
+  * Avoid blank lines between items of one list, because they wrap the neighboring items in `<p>` and add spacing
 * Unicode fractions are used (⅛ ¼ ⅓ ½ ⅔ ¾), not decimal or spelled-out fractions
 * Template sections (Prepare/Cook or Bake/Post-cook or Post-bake) are kept or removed as appropriate for the recipe

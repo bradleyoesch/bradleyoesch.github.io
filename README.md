@@ -1,22 +1,27 @@
 # Pages
 
-Created with [Github Pages][github-pages].
+Built with `build.py` ([Python-Markdown][python-markdown]) and hosted on [GitHub Pages][github-pages].
 
 Live at [pages.bradleyoesch.com][live-url].
 
 ## Development
 
-### Setup (one-time)
-```bash
-make setup
-```
+Needs Python 3. The first `make` command creates a `.venv` and installs `requirements.txt`.
 
 ### Run locally
 ```bash
 make run
 ```
 
-The site will be available at `http://localhost:4000` with live reload.
+The site will be available at `http://localhost:4000`. It rebuilds when a file changes, so refresh the browser to see edits.
+
+### Build and check
+```bash
+make build   # build the site into _site/
+make check   # build, then fail if any local link or image is broken
+```
+
+Pushing to `main` runs `.github/workflows/pages.yml`, which runs the same check as `make check` and deploys `_site/` to GitHub Pages.
 
 ## Drivetone
 
@@ -41,4 +46,5 @@ This creates a directory under `/recipes`.
 [drivetone]: /drivetone
 [github-pages]: https://pages.github.com/
 [live-url]: http://pages.bradleyoesch.com/
+[python-markdown]: https://python-markdown.github.io/
 [recipes]: /recipes

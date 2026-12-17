@@ -29,14 +29,14 @@ OUT = ROOT / "_site"
 SITE_NAME = "Bradley Oesch"
 PORT = 4000
 
-# Directories starting with "_" or "." are skipped too, as Jekyll did.
+# Directories starting with "_" or "." are skipped too.
 SKIP_DIRS = {"docs", "node_modules"}
 # Repository docs and the recipe template that new.sh copies, not pages.
 SKIP_FILES = {"README.md", "CLAUDE.md", "AGENTS.md", "recipes/template.md"}
 ASSET_SUFFIXES = {".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".ico", ".css"}
 
-# kramdown, which Jekyll used, adds heading ids, typographic quotes and dashes, tables,
-# and {:attr="value"} attributes by default. These extensions do the same.
+# Heading ids, typographic quotes and dashes, tables, and {:attr="value"} attributes,
+# as kramdown (the renderer the site used with Jekyll) produced.
 # fenced_code is left out because it also rewrites ``` fences inside raw HTML, like the <pre> in recipes/prompts.md.
 MARKDOWN_EXTENSIONS = ["attr_list", "tables", "toc", "smarty", "sane_lists"]
 
@@ -68,7 +68,7 @@ def source_files():
             path = Path(dirpath, name)
             if path.relative_to(ROOT).as_posix() in SKIP_FILES:
                 continue
-            if path.suffix == ".md" or path.suffix in ASSET_SUFFIXES or path.suffix == ".scss":
+            if path.suffix == ".md" or path.suffix in ASSET_SUFFIXES:
                 yield path
 
 
@@ -114,10 +114,6 @@ def build():
         if src.suffix == ".md":
             dest.with_suffix(".html").write_text(render_page(md, src.read_text()))
             pages += 1
-        elif src.suffix == ".scss":
-            # The stylesheet is plain CSS; Jekyll needed the empty front matter to process it.
-            _, css = split_front_matter(src.read_text())
-            dest.with_suffix(".css").write_text(css)
         else:
             shutil.copy2(src, dest)
     print(f"Built {pages} pages into {OUT.relative_to(ROOT)}/")
