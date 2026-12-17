@@ -46,7 +46,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 1. Small bowl, mix slurry
     - **1 tsp baking soda**
     - **½ tsp water**
-    1. Mix in **1½ lb ground pork**
+        1. Mix in **1½ lb ground pork**
 1. Small bowl, whisk together for sauce
     - **2 T dark soy sauce**
     - **2 T oyster sauce**

@@ -73,8 +73,8 @@ _<sup>Image source: <https://nytimes.com></sup>_
 1. Preheat oven to 350°F
 1. Roll dough into **45g balls**
 1. In small bowl
-   - **¼ cup (50g) granulated sugar**
-   - **2 T ground nutmeg**
+    - **¼ cup (50g) granulated sugar**
+    - **2 T ground nutmeg**
 1. Roll dough balls in **sugar mixture**
 1. Arrange on parchment-lined baking sheet 3" apart
 

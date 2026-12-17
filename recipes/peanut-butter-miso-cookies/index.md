@@ -29,6 +29,7 @@ _<sup>Image source: <https://example.com></sup>_
 - 1½ tsp vanilla extract
 
 Changes
+
 - already added a bit more cinnamon
 - maybe slightly more peanut butter, less miso or leave as is
 - balls or disks?

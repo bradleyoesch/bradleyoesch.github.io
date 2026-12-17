@@ -50,8 +50,6 @@ _<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 1. Lower oven rack to lower third position
 1. Preheat oven to 350°F
-
-
 1. Spray loaf pan with **vegetable oil**
 1. Line longer side of loaf pan with parchment paper
 

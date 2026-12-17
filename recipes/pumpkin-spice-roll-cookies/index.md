@@ -137,7 +137,6 @@ _Preheat oven to 350°F_
     1. Whisk
         - Sifted confectioners' sugar
     1. Add pinch of kosher salt
-
 1. Drizzle over cookies
     - Will set after about 1 hour
 
