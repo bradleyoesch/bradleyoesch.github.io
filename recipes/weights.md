@@ -2,7 +2,8 @@
 
 Volume-to-weight conversions copied from the [King Arthur Ingredient Weight Chart](https://www.kingarthurbaking.com/learn/ingredient-weight-chart), trimmed to ingredients that fit this site. Volumes use the same units as the recipes: cup, T (tablespoon), tsp.
 
-- This site uses 200g per cup for granulated and packed brown sugar (King Arthur says 198g and 213g) and 125g per cup for all-purpose, bread, and cake flour (King Arthur says 120g). The table uses those numbers instead of King Arthur's.
+- The granulated sugar, brown sugar, and all-purpose, bread, and cake flour rows use this site's own rounder numbers, not King Arthur's
+- `convert.py` reads these tables, so edit numbers here and nowhere else
 - Kosher salt weights differ a lot by brand, so check which one a source recipe uses
 
 ## Flours, starches, and grains
