@@ -15,19 +15,9 @@
 
 ### Meals
 
-- [Black Pepper Beef and Celery Stir-fry](./black-pepper-beef-celery-stir-fry)
-- [Brothy Pasta with Chickpeas](./brothy-pasta-with-chickpeas)
-- [Chicken Piccata](./chicken-piccata)
 - [Chili](./chili)
 - [Halal Chicken and Rice](./halal-chicken-and-rice)
-- [Ponzu Beef Bowl](./ponzu-beef-bowl)
-- [Spicy Chicken Stir Fry with Celery and Peanuts](./spicy-chicken-stir-fry-with-celery-and-peanuts)
 - [Thai Basil Stir Fry](./thai-basil-stir-fry)
-- [Turmeric Salmon with Coconut Crisp](./turmeric-salmon-with-coconut-crisp)
-
-### Sides
-
-- [Corn Salsa](./corn-salsa)
 
 ### Desserts
 
@@ -48,5 +38,3 @@
 ### Drinks
 
 - [Quick Eggnog](./quick-eggnog)
-
-## Uncategorized
