@@ -19,7 +19,7 @@ _<sup>Image source: <https://seriouseats.com></sup>_
 - **Kosher salt**
 - 1 medium **orange**
 - ½ **white onion**
-- 4 cloves ***garlic***
+- 4 cloves **garlic**
 - 2 **dried bay leaves**
 - ¼ cup **neutral oil**
 

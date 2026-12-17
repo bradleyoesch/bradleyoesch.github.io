@@ -15,6 +15,7 @@
 
 ### Meals
 
+- [Carnitas](./carnitas)
 - [Chili](./chili)
 - [Halal Chicken and Rice](./halal-chicken-and-rice)
 - [Thai Basil Stir Fry](./thai-basil-stir-fry)
