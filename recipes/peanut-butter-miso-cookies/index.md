@@ -103,3 +103,4 @@ _<sup>Image source: <https://example.com></sup>_ -->
 ### Changelog
 
 - 2026-12-21: reduced kosher salt from ¼ tsp to ⅛ tsp, too salty with the miso
+- 2026-12-22: Tbh next time try removing the salt altogether, and reduce miso by like 20%, and increase peanut butter by like 20%
