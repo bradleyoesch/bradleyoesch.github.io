@@ -21,7 +21,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 - ¾ tsp **baking soda**
 - ½ tsp **baking powder**
 - ¾ tsp **ground cinnamon**
-- ¼ tsp **kosher salt**
+- ⅛ tsp **kosher salt**
 - ½ cup (113g; 1 stick) **unsalted butter**, room temperature
 - 1 cup (200g) packed **dark brown sugar**
 - 2 T (25g) **granulated sugar**
@@ -52,7 +52,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
     - **¾ tsp baking soda**
     - **½ tsp baking powder**
     - **¾ tsp ground cinnamon**
-    - **¼ tsp kosher salt**
+    - **⅛ tsp kosher salt**
 1. In large bowl
     1. Beat until smooth and fluffy
         - **½ cup (113g; 1 stick) unsalted butter, room temperature**
@@ -99,3 +99,7 @@ _<sup>Image source: <https://example.com></sup>_ -->
 
 - Will keep in airtight container at room temperature or in the refrigerator for about a week
 - Dough balls will keep in the refrigerator or freezer to bake later
+
+### Changelog
+
+- 2026-12-21: reduced kosher salt from ¼ tsp to ⅛ tsp, too salty with the miso
