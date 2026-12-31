@@ -15,8 +15,8 @@ _<sup>Image source: <https://butternutbakeryblog.com/best-chocolate-chip-cookies
 
 ### Ingredients
 
-- ½ cup (113g; 1 stick) **unsalted butter** (melted, cooled)
-- ½ cup (100g) **packed light brown sugar**
+- ½ cup (113g; 1 stick) **unsalted butter** (melted or browned, cooled; if browned, add back 22g water)
+- ½ cup (100g) **packed light or dark brown sugar**
 - ⅜ cup (75g) **granulated sugar**
 - 2 tsp **vanilla extract**
 - 1 **large egg**
@@ -24,7 +24,7 @@ _<sup>Image source: <https://butternutbakeryblog.com/best-chocolate-chip-cookies
 - ½ tsp **baking powder**
 - ¾ tsp **kosher salt**
 - 1⅓ cups (165g) **all-purpose flour**
-- 1½ cups (255g) **semi-sweet chocolate chips**, plus more for topping
+- 1½ cups (240g) **semi-sweet chocolate chips**, plus more for topping
 - **Flaky sea salt**, for topping
 
 ### Special Equipment
@@ -43,8 +43,8 @@ _<sup>Image source: <https://butternutbakeryblog.com/best-chocolate-chip-cookies
 
 1. In large bowl
     1. ~1 min - whisk vigorously until it becomes a paste
-        - **½ cup (113g; 1 stick) unsalted butter (melted, cooled)**
-        - **½ cup (100g) packed light brown sugar**
+        - **½ cup (113g; 1 stick) unsalted butter (melted or browned, cooled)**
+        - **½ cup (100g) packed light or dark brown sugar**
         - **⅜ cup (75g) granulated sugar**
     1. Whisk until smooth
         - **1 large egg**
@@ -56,7 +56,7 @@ _<sup>Image source: <https://butternutbakeryblog.com/best-chocolate-chip-cookies
     1. Switch to spatula, fold in
         - **1⅓ cups (165g) all-purpose flour**
     1. Halfway through folding, add and fold until dough is smooth, glossy, and soft
-        - **1½ cups (255g) semi-sweet chocolate chips**
+        - **1½ cups (240g) semi-sweet chocolate chips**
 
 ### Chill
 
