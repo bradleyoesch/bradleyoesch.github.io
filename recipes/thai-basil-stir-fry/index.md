@@ -5,10 +5,7 @@
     - Cook time: 10 minutes
 - Yield: 4 servings
 
-<!--
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://example.com></sup>_ -->
 
 ## Inventory
 

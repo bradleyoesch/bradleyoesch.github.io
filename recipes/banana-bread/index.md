@@ -7,10 +7,9 @@
 - Yield: 1 standard loaf
 - Modified from: [I Am a Food Blog](https://iamafoodblog.com/flour-bakerys-banana-bread/)
 
-<!--
 ![](./hero.jpg){:width="600px"}
 <br />
-_<sup>Image source: <https://example.com></sup>_ -->
+_<sup>Image source: <https://iamafoodblog.com/flour-bakerys-banana-bread/></sup>_
 
 ## Inventory
 
