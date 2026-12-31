@@ -6,6 +6,7 @@
     - Post-cook time: 10 minutes
 - Yield: 24 brownies
 - Modified from: [Sarah Kieffer](https://www.thevanillabeanblog.com/100-cookies/)
+
 ![](./hero.jpg){:width="600px"}
 
 ## Inventory
