@@ -9,8 +9,6 @@
 - Author: [Sarah Kieffer](https://sallysbakingaddiction.com/pumpkin-spice-roll-cookies/)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 ## Inventory
 

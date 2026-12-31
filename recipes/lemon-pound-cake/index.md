@@ -8,8 +8,6 @@
 - Author: [Sally's Baking Addiction](https://sallysbakingaddiction.com/iced-lemon-pound-cake)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 ## Inventory
 

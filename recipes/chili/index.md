@@ -8,8 +8,6 @@
 - Modified from: [Alex Bilski](https://www.youtube.com/watch?v=YgSPaXgAdzE), [J. Kenji López-Alt](https://www.seriouseats.com/the-best-chili-recipe), [Daniel Gritzer](https://www.seriouseats.com/pressure-cooker-ground-beef-and-bean-chili), [Amy + Jacky](https://www.pressurecookrecipes.com/instant-pot-chili/)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://seriouseats.com></sup>_
 
 ## Inventory
 

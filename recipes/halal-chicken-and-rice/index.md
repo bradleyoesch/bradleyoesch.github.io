@@ -8,8 +8,6 @@
 - Modified from: [Ethan Chlebowski](https://www.ethanchlebowski.com/cooking-techniques-recipes/street-cart-chicken-amp-yellow-rice), [Serious Eats](https://www.seriouseats.com/serious-eats-halal-cart-style-chicken-and-rice-white-sauce-recipe)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://yourhomebasedmom.com></sup>_
 
 ## Inventory
 

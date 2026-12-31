@@ -9,8 +9,6 @@
 - Modified from: [Vaughn Vreeland](https://cooking.nytimes.com/recipes/1021715-eggnog-snickerdoodles)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://nytimes.com></sup>_
 
 ## Inventory
 

@@ -7,8 +7,6 @@
 - Modified from: Grammy
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://nytimes.com></sup>_
 
 ## Inventory
 

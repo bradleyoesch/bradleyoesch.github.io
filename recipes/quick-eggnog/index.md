@@ -5,8 +5,6 @@
 - Yield: 3 (small) servings
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://eatingwell.com></sup>_
 
 ## Inventory
 

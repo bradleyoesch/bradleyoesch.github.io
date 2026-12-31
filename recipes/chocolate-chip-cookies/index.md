@@ -8,8 +8,6 @@
 - Modified from: [Butternut Bakery](https://butternutbakeryblog.com/best-chocolate-chip-cookies/)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://butternutbakeryblog.com/best-chocolate-chip-cookies/></sup>_
 
 ## Inventory
 

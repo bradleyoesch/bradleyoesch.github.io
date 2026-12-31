@@ -9,8 +9,6 @@
 - Modified from: [Sarah Kieffer](https://sallysbakingaddiction.com/soft-molasses-cookies/)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 ## Inventory
 

@@ -7,8 +7,6 @@
 - Modified from: [The Baker Chick](https://www.thebakerchick.com/peanut-butter-miso-cookies/)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://www.thebakerchick.com/peanut-butter-miso-cookies/></sup>_
 
 ## Inventory
 

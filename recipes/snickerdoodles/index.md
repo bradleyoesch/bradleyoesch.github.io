@@ -8,8 +8,6 @@
 - Modified from: [Sally's Baking Addiction](https://sallysbakingaddiction.com/soft-thick-snickerdoodles-in-20-minutes/)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://sallysbakingaddiction.com></sup>_
 
 ## Inventory
 

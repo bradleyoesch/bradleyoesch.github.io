@@ -8,8 +8,6 @@
 - Modified from: [Author](https://example.com)
 
 ![](./hero.jpg){:width="600px"}
-<br />
-_<sup>Image source: <https://example.com></sup>_
 
 ## Inventory
 
