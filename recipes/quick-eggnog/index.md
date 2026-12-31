@@ -1,10 +1,10 @@
 # Quick Eggnog
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 15 minutes
     - Prep time: 15 minutes
 - Yield: 3 (small) servings
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

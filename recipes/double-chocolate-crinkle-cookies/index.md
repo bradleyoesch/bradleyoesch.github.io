@@ -1,5 +1,7 @@
 # Double Chocolate Crinkle Cookies
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 3 hours 45 minutes
     - Prep time: 20 minutes
     - Chill time: 3 hours
@@ -7,8 +9,6 @@
     - Post-cook time: 10 minutes
 - Yield: 20-22 cookies
 - Modified from: [Sally's Baking Addiction](https://sallysbakingaddiction.com/double-chocolate-crinkle-cookies/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

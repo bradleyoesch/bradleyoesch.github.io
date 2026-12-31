@@ -1,12 +1,12 @@
 # Chocolate Sheath Cake
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 60 minutes
     - Prep time: 30 minutes
     - Cook time: 30 minutes
 - Yield: 1 9x13 cake
 - Modified from: Grammy
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

@@ -1,12 +1,12 @@
 # Peanut Butter Miso Cookies
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 20 minutes
     - Prep time: 10 minutes
     - Cook time: 10 minutes
 - Yield: 18-20 cookies
 - Modified from: [The Baker Chick](https://www.thebakerchick.com/peanut-butter-miso-cookies/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

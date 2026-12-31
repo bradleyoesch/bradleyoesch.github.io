@@ -1,5 +1,7 @@
 # Brownie Cookies
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 45 minutes
     - Prep time: 30 minutes
     - Chill time: 0 minutes
@@ -7,8 +9,6 @@
     - Post-cook time: 10 minutes
 - Yield: 16 3-4" cookies
 - Author: [Sarah Kieffer](https://www.thevanillabeanblog.com/100-cookies/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

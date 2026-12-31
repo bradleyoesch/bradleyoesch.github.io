@@ -1,5 +1,7 @@
 # Soft Ginger Molasses Cookies
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 2 hours
     - Prep time: 30 minutes
     - Chill time: 60 minutes
@@ -7,8 +9,6 @@
     - Post-cook time: 10 minutes
 - Yield: 30-32 cookies
 - Modified from: [Sarah Kieffer](https://sallysbakingaddiction.com/soft-molasses-cookies/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

@@ -1,12 +1,12 @@
 # Big Ol Fluffy Pancakes
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 35 minutes
     - Prep time: 20 minutes
     - Cook time: 15 minutes
 - Yield: 4 servings
 - Modified from: [Matty Matheson](https://www.youtube.com/watch?v=2iWUUcW08ac), [Frank Proto](https://youtu.be/vkcHmpKxFwg)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

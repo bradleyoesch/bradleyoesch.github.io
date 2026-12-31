@@ -1,13 +1,13 @@
 # Chili
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 90 minutes
     - Prep time: 45 minutes
     - Cook time: 45 minutes
     - Post-cook time: 5 minutes
 - Yield: 4 servings
 - Modified from: [Alex Bilski](https://www.youtube.com/watch?v=YgSPaXgAdzE), [J. Kenji López-Alt](https://www.seriouseats.com/the-best-chili-recipe), [Daniel Gritzer](https://www.seriouseats.com/pressure-cooker-ground-beef-and-bean-chili), [Amy + Jacky](https://www.pressurecookrecipes.com/instant-pot-chili/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

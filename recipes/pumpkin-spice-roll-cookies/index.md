@@ -1,5 +1,7 @@
 # Pumpkin Spice Roll Cookies
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 3 hours 10 minutes
     - Prep time: 45 minutes
     - Chill time: 2 hours
@@ -7,8 +9,6 @@
     - Post-cook time: 10 minutes
 - Yield: 48 cookies
 - Author: [Sarah Kieffer](https://sallysbakingaddiction.com/pumpkin-spice-roll-cookies/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

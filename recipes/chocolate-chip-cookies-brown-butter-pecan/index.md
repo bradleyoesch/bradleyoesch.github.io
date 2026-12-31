@@ -1,5 +1,7 @@
 # Chocolate Chip Cookies (Brown Butter Pecan)
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 2 hours 50 minutes to 3 days
     - Prep time: 30 minutes
     - Chill time: 2 hours to 3 days
@@ -7,8 +9,6 @@
     - Post-cook time: 5 minutes
 - Yield: 36 cookies
 - Modified from: [Sally's Baking Addiction](https://sallysbakingaddiction.com)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

@@ -1,13 +1,13 @@
 # Carnitas
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 4 hours
     - Prep time: 15 minutes
     - Cook time: 3½ hours
     - Post-cook time: 15 minutes
 - Yield: ~3 lbs
 - Author: [J. Kenji López-Alt](https://www.seriouseats.com/no-waste-tacos-de-carnitas-with-salsa-verde-recipe)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

@@ -1,13 +1,13 @@
 # TEMPLATE
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: ?? minutes
     - Prep time: ?? minutes
     - Cook time: ?? minutes
     - Post-cook time: ?? minutes
 - Yield: ??
 - Modified from: [Author](https://example.com)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

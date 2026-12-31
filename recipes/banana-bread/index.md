@@ -1,13 +1,13 @@
 # Banana Bread
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 2 hours
     - Prep time: 15 minutes
     - Cook time: 75 minutes
     - Post-cook time: 30 minutes, plus cooling completely
 - Yield: 1 standard loaf
 - Modified from: [I Am a Food Blog](https://iamafoodblog.com/flour-bakerys-banana-bread/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

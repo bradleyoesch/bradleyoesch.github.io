@@ -1,13 +1,13 @@
 # Lemon Pound Cake
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 2 hours 20 minutes
     - Prep time: 20 minutes
     - Cook time: 60 minutes
     - Post-cook time: 60 minutes
 - Yield: 1 9x5 loaf
 - Author: [Sally's Baking Addiction](https://sallysbakingaddiction.com/iced-lemon-pound-cake)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

@@ -1,13 +1,13 @@
 # Halal Chicken and Rice
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 50 minutes
     - Prep time: 15 minutes
     - Cook time: 25 minutes
     - Post-cook time: 10 minutes
 - Yield: 4 servings
 - Modified from: [Ethan Chlebowski](https://www.ethanchlebowski.com/cooking-techniques-recipes/street-cart-chicken-amp-yellow-rice), [Serious Eats](https://www.seriouseats.com/serious-eats-halal-cart-style-chicken-and-rice-white-sauce-recipe)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

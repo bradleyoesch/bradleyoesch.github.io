@@ -1,5 +1,7 @@
 # Eggnog Snickerdoodles
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 70 minutes
     - Prep time: 20 minutes
     - Rest time: 30 minutes
@@ -7,8 +9,6 @@
     - Post-cook time: 5 minutes
 - Yield: 24 cookies
 - Modified from: [Vaughn Vreeland](https://cooking.nytimes.com/recipes/1021715-eggnog-snickerdoodles)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

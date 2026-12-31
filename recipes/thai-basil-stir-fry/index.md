@@ -1,11 +1,11 @@
 # Thai Basil Stir Fry
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 45 minutes
     - Prep time: 35 minutes
     - Cook time: 10 minutes
 - Yield: 4 servings
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

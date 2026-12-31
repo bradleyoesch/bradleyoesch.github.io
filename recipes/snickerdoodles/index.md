@@ -1,13 +1,13 @@
 # Snickerdoodles
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 40 minutes
     - Prep time: 20 minutes
     - Cook time: 10 minutes
     - Post-cook time: 10 minutes
 - Yield: 24 cookies
 - Modified from: [Sally's Baking Addiction](https://sallysbakingaddiction.com/soft-thick-snickerdoodles-in-20-minutes/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 

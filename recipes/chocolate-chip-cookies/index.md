@@ -1,13 +1,13 @@
 # Chocolate Chip Cookies
 
+![](./hero.jpg){:width="600px"}
+
 - Total time: 1 hour 30 minutes or more
     - Prep time: 15 minutes
     - Chill time: at least 1 hour
     - Cook time: 15 minutes
 - Yield: 12 cookies
 - Modified from: [Butternut Bakery](https://butternutbakeryblog.com/best-chocolate-chip-cookies/)
-
-![](./hero.jpg){:width="600px"}
 
 ## Inventory
 
