@@ -18,7 +18,7 @@ The site will be available at `http://localhost:4000`. It rebuilds when a file c
 ### Build and check
 ```bash
 make build   # build the site into _site/
-make check   # build, then fail if any local link or image is broken
+make check   # build, then fail on broken local links or images, or images without blank lines around them
 make test    # run the browser tests in tests/ (needs Google Chrome)
 ```
 

@@ -10,7 +10,7 @@ Bradley Oesch's personal website, live at `pages.bradleyoesch.com`. `build.py` r
 
 * `make run` - serves the site at `http://localhost:4000` and rebuilds when a file changes (refresh the browser; there is no live reload)
 * `make build` - builds the site into `_site/` (not committed)
-* `make check` - builds, then fails if any local link or image is broken. The deploy workflow runs the same check, so run it before committing content changes
+* `make check` - builds, then fails if any local link or image is broken, or if an image line lacks a blank line on either side. The deploy workflow runs the same check, so run it before committing content changes
 * `make recipe` - interactive script to scaffold a recipe (see Recipe System)
 * `make test` - runs the browser tests in `tests/` (the copy link on `recipes/prompts.md`). Playwright drives the installed Google Chrome, so Chrome must be installed. Deploys do not run these tests
 

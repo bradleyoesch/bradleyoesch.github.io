@@ -2,7 +2,8 @@
 """Build the site into _site/ with Python-Markdown, check it, or preview it.
 
     python build.py          build into _site/
-    python build.py check    build, then check that every local link and image resolves
+    python build.py check    build, then check that every local link and image resolves,
+                             and that every image line has a blank line on either side
     python build.py serve    preview at http://localhost:4000, rebuilding when a source file changes
 
 Every .md file becomes an .html file at the same path: foo/index.md becomes foo/index.html
@@ -139,8 +140,26 @@ class LinkCollector(HTMLParser):
                 self.links.append(value)
 
 
+def unspaced_images():
+    """Return image lines in the Markdown sources that lack a blank line on either side.
+
+    Without one, Python-Markdown folds the image into the list item or paragraph next to it.
+    """
+    found = []
+    for src in source_files():
+        if src.suffix != ".md":
+            continue
+        text = re.sub(r"<!--.*?-->", "", src.read_text(), flags=re.DOTALL)
+        lines = ["", *text.splitlines(), ""]
+        for i, line in enumerate(lines[1:-1], start=1):
+            if line.startswith("![") and (lines[i - 1].strip() or lines[i + 1].strip()):
+                found.append(f"{src.relative_to(ROOT)}: {line}")
+    return found
+
+
 def check():
-    """Check that every local href and src in every page resolves to a built file."""
+    """Check that every local href and src in every page resolves to a built file,
+    and that every image line has a blank line on either side."""
     build()
     broken = []
     pages = sorted(OUT.rglob("*.html"))
@@ -162,6 +181,10 @@ def check():
     print(f"Checked {len(pages)} pages")
     if broken:
         print("Broken links:\n  " + "\n  ".join(broken))
+    unspaced = unspaced_images()
+    if unspaced:
+        print("Images without a blank line on either side:\n  " + "\n  ".join(unspaced))
+    if broken or unspaced:
         sys.exit(1)
 
 
